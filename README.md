@@ -19,7 +19,7 @@ NumPy, Pandas, Matplotlib, Seaborn, Plotly, Missingno, and Scikit-learn.
 **Goal:** Understand, clean, analyze, and visualize data before building ML models.
 
 <p align="center">
-  <img src="00_Understand-Datasets/Understanding_Datasets.png" alt="EDA Roadmap" width="100%">
+  <img src="Understanding_Datasets.png" alt="EDA Roadmap" width="100%">
 </p>
 
 # 🐍 Expn0. 01 (Essential Python Libraries for Data Science, ML & DL)
