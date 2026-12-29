@@ -18,9 +18,7 @@ NumPy, Pandas, Matplotlib, Seaborn, Plotly, Missingno, and Scikit-learn.
 
 **Goal:** Understand, clean, analyze, and visualize data before building ML models.
 
-<p align="center">
-  <img src="Understanding_Datasets.png" alt="EDA Roadmap" width="100%">
-</p>
+![Understand Datasets](Understanding_Datasets.png)
 
 <br>
 
@@ -40,8 +38,6 @@ This repository provides a practical introduction to essential Python libraries 
 
 **Goal:** Learn essential Python libraries through simple theory, practical examples, and hands-on coding.
 
-<p align="center">
-  <img src="Python’s essential data science libraries" alt="Python Libraries" width="100%">
-</p>
+![Python's essential data science libraries](Python’s essential data science libraries.png)
 
 <br>
