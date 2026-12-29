@@ -38,6 +38,6 @@ This repository provides a practical introduction to essential Python libraries 
 
 **Goal:** Learn essential Python libraries through simple theory, practical examples, and hands-on coding.
 
-![Python's essential data science libraries](Python’s essential data science libraries.png)
+![Python's essential data science libraries](Python’s_essential_data_science_libraries.png)
 
 <br>
